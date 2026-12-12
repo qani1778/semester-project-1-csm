@@ -1,0 +1,44 @@
+.hero-image figcaption {
+  position: absolute;
+  inset: auto 1.5rem 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: .8rem;
+}
+
+.stamp {
+  position: absolute;
+  z-index: 1;
+  top: 2.25rem;
+  right: -2rem;
+  margin: 0;
+  padding: .45rem .8rem;
+  background: var(--lime);
+  color: var(--ink);
+  font-size: .75rem;
+}
+
+.discover-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.2rem, 2.2vw, 2rem) var(--gap);
+}
+.discover-layout img { aspect-ratio: 1.93; object-fit: cover; }
+.stat strong { display: block; color: var(--lime); font: 550 clamp(2.7rem, 5vw, 4.25rem)/1.04 var(--heading); }
+.stat { align-self: end; }
+.discover-detail { grid-column: 1 / -1; margin-top: 0; }
+
+.card .reading-photo { object-position: center top; }
+
+@media (max-width: 64rem) {
+  .stamp { display: none; }
+}
+
+@media (max-width: 47.99rem) {
+  .discover-layout { grid-template-columns: minmax(0, 1fr); }
+  .hero-image figcaption { display: none; }
+  .discover-layout .stat { grid-row: 4; }
+  .discover-detail { grid-row: 5; }
+  .discover-layout img { aspect-ratio: 1.9; }
+}

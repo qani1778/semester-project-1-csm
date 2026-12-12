@@ -1,0 +1,69 @@
+.card-plain { background: white; gap: 0; }
+
+.card-plain img { aspect-ratio: 1.85; }
+
+.card-plain .card-body { padding: 1.5rem; }
+
+.card-plain a { color: var(--blue); }
+
+.explore-intro .lead { align-self: center; font-size: clamp(1rem, 1.3vw, 1.15rem); }
+.explore-intro .eyebrow { font-size: .75rem; margin-bottom: 1rem; }
+.explore-links { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+.jump { display: inline-block; padding-block: .6rem; font-size: .9rem; }
+.theme-layout { grid-template-columns: 1fr .98fr; }
+.anatomy { margin-top: clamp(1.25rem, 3vw, 2.5rem); width: 64%; aspect-ratio: 1.05; object-fit: cover; }
+.mobile-anatomy { display: none; }
+.theme-list { list-style: none; padding: 0; margin: 0; }
+.theme-list li {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: .85rem 1.3rem;
+  border-top: 1px solid rgb(255 255 255 / .35);
+  padding-block: .75rem;
+}
+.theme-list span { color: var(--lime); font-size: .75rem; }
+.theme-list img { grid-column: 2; width: 76%; aspect-ratio: 2.8; object-fit: cover; }
+.theme-list h3 { font-size: clamp(1.15rem, 1.55vw, 1.45rem); }
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 2rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.photo-gallery figure {
+  height: 100%;
+  background: var(--paper);
+}
+
+.photo-gallery img {
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: white;
+}
+
+.photo-gallery figcaption { padding: .75rem 1rem; }
+
+@media (max-width: 64rem) {
+  .photo-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 47.99rem) {
+  .card-plain { padding: 1.25rem; gap: 1rem; }
+  .card-plain .card-body { padding: 0; }
+  .explore-gallery { aspect-ratio: 1.9; }
+  .anatomy { display: none; }
+  .theme-list .mobile-anatomy { display: block; }
+  .theme-list li { display: flex; flex-direction: column; }
+  .theme-list li h3 { order: 1; }
+  .theme-list li span { display: none; }
+  .theme-list li img { width: 100%; aspect-ratio: 1.95; }
+  .theme-list li .mobile-anatomy { aspect-ratio: 1.855; }
+}
+
+@media (max-width: 25rem) {
+  .photo-gallery { grid-template-columns: minmax(0, 1fr); }
+}

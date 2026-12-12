@@ -1,0 +1,7 @@
+.schedule { padding: clamp(1rem, 1.6vw, 1.4rem); }
+.schedule strong { display: block; font: 550 clamp(1.75rem, 2.75vw, 2.75rem)/1.1 var(--heading); }
+.schedule-photo { aspect-ratio: 2.1; object-fit: cover; }
+
+@media (max-width: 47.99rem) {
+  .mobile-copy-first { grid-row: 1; }
+}

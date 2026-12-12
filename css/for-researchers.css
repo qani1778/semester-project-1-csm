@@ -1,0 +1,26 @@
+.kicker { color: var(--lime); font-weight: 550; font-size: 1.1rem; }
+
+.illustration { width: min(9rem, 52%); }
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.research-grid img { grid-column: 1 / -1; }
+.route-tile {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--paper);
+  padding: clamp(.9rem, 1.75vw, 1.4rem);
+  font: 550 clamp(1.05rem, 1.6vw, 1.45rem)/1.2 var(--heading);
+  text-decoration: none;
+}
+.route-tile.lime { background: var(--lime); }
+.route-tile:hover { text-decoration: underline; }
+
+@media (max-width: 47.99rem) {
+  .illustration { margin-inline: auto; }
+  .research-grid { grid-template-columns: minmax(0, 1fr); }
+  .research-grid img { grid-row: 1; }
+}

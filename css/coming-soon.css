@@ -1,0 +1,4 @@
+.placeholder { min-height: 40vh; }
+.placeholder-links { padding-inline-start: 1.25rem; }
+.placeholder-links a { display: inline-block; padding-block: .35rem; }
+.placeholder-links :target { font-weight: 550; }
